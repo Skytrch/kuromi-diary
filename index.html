@@ -148,3 +148,21 @@ if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWork
 </script>
 </body>
 </html>
+<style>
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button, a, .book, [role="button"] {
+  touch-action: manipulation;
+}
+
+button:active,
+a:active,
+.book:active,
+[role="button"]:active,
+.stars button:active {
+  transform: scale(0.96);
+  transition: transform 0.12s ease;
+}
+</style>
